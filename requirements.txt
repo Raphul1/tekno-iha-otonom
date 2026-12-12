@@ -1,0 +1,23 @@
+# --- MAVLink ve Donanım Haberleşmesi ---
+pymavlink>=2.4.49
+pyserial>=3.5
+
+# --- Konfigürasyon ve Veri İşleme ---
+PyYAML>=6.0.1
+numpy>=1.26.0
+
+# --- Görüntü İşleme ---
+# Not: Ekransız (headless) görev bilgisayarında bunu kaldırıp
+# 'opencv-python-headless>=4.10.0' paketini kurun.
+opencv-python>=4.10.0
+
+# --- Yer İstasyonu / Sunucu Haberleşmesi ---
+requests>=2.31.0
+
+# --- Birim Testleri ---
+pytest>=8.0.0
+
+# --- Opsiyonel: Derin Öğrenme (Hedef Tespiti Aşamasında) ---
+# PyTorch'u önce cihazınızın CUDA/JetPack sürümüne göre kurun, ardından açın:
+# ultralytics>=8.3.0
+# onnxruntime>=1.20.0

@@ -1,0 +1,82 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Sanal Ortamlar (Virtual Environments) ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Test ve Analiz Önbellekleri ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDE ve İşletim Sistemi ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Gizli Anahtarlar ve Ortam Değişkenleri ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- ArduPilot SITL / MAVLink / Uçuş Logları ---
+logs/
+backups/
+terrain/
+eeprom.bin
+mav.tlog
+mav.tlog.raw
+mav.parm
+*.tlog
+*.tlog.raw
+*.log
+*.bin
+*.BIN
+*.csv
+
+# --- Görüntü İşleme, Medya ve Yapay Zeka Ağırlıkları ---
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.bag
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.weights
+vision/weights/*
+!vision/weights/.gitkeep
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
